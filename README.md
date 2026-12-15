@@ -1,6 +1,24 @@
+# Online courses · What attracts viewers?
+
+Compare viewership by course subject, language and duration. Check how many courses are in each group before comparing total views. Subtitle availability may coincide with other course characteristics.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [EdTech  Online Courses Aanalysis Power BI  Project.pbix](./EdTech%20%20Online%20Courses%20Aanalysis%20Power%20BI%20%20Project.pbix)
+- [Background Image.jpg](./Background%20Image.jpg)
+- [List of functions.pdf](./List%20of%20functions.pdf)
+- [Online_Courses.csv](./Online_Courses.csv)
+- [Power BI Project Dashboard.pdf](./Power%20BI%20Project%20Dashboard.pdf)
+- [Project Problem Statement.pdf](./Project%20Problem%20Statement.pdf)
+- [schema.PNG](./schema.PNG)
+
+Download the PBIX file and open it in Power BI Desktop. Explore the saved report before refreshing. Refreshing may require local data paths.
+
 <div align="center">
 
-# EdTech Online Courses Analysis
+## EdTech Online Courses Analysis
 ### Power BI Portfolio Project | Course Catalog, Languages & Learner Engagement
 
 <img width="2244" height="701" alt="EdTech Courses Analysis Banner" src="https://github.com/user-attachments/assets/8ca739b5-dbb5-4d86-950f-1b5bc6ab2051" />
@@ -125,20 +143,6 @@ The supplied report uses a dark maroon and light-pink theme. A refreshed visual 
 
 **Important:** AI-rendered mockups are *design concepts only*. They must not replace the original dashboard as quantitative evidence unless values and labels are rebuilt from the actual model.
 
-## Repository Files
-
-```text
-EdTech-Online-Courses-Analysis/
-├── README.md
-├── assets/
-│   ├── edtech-banner.png
-│   └── original-dashboard.png
-├── EdTech Online Courses Analysis.pbix   # add original file if desired
-└── Power BI Project Dashboard.pdf        # add original export if desired
-```
-
-The last two entries are suggested filenames; keep the real filenames when uploading the source files. GitHub's normal preview cannot interact with `.pbix` reports, so include screenshots and clear reproduction notes.
-
 ## About the Analyst
 
 **Khurram Naveed** — Data Analyst | Power BI | SQL Server | Excel
@@ -149,4 +153,3 @@ The last two entries are suggested filenames; keep the real filenames when uploa
 ---
 
 <div align="center"><strong>Better questions. Clearer analysis. More useful learning insights.</strong></div>
-
